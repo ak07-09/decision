@@ -1,4 +1,4 @@
-# Decision Tree Employee Attrition Project
+# Decision Tree 
 
 This project uses Decision Tree for:
 
